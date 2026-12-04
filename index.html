@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Famille Roussel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!--
+  Modèle Fil de famille. Ne modifiez pas ce fichier pour un nouveau client :
+  tout le contenu vient de famille.js et du dossier photos/.
+-->
+
+<div class="ribbon" id="ribbon" hidden>
+  <span>Démonstration · la famille Roussel est fictive</span>
+  <a href="#fildefamille" class="ribbon-btn">Créer le site de ma famille</a>
+</div>
+
+<header class="topbar" id="topbar">
+  <a href="#accueil" class="brand" id="brand">Les Roussel</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#histoire">Histoire</a>
+    <a href="#arbre">Arbre</a>
+    <a href="#archives">Archives</a>
+    <a href="#galerie">Photos</a>
+    <a href="#frise">Frise</a>
+    <a href="#souvenirs">Souvenirs</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="accueil">
+    <div class="hero-img" id="heroImg" role="img"></div>
+    <div class="hero-inner">
+      <p class="hero-kicker" id="heroPeriode"></p>
+      <h1 id="heroTitre"></h1>
+      <p class="hero-sub" id="heroSous"></p>
+      <div class="hero-cta">
+        <a href="#histoire" class="btn btn-light">Découvrir leur histoire</a>
+        <a href="#archives" class="btn btn-ghost">Ouvrir les archives</a>
+      </div>
+      <dl class="hero-stats" id="heroStats"></dl>
+    </div>
+    <p class="hero-caption" id="heroLegende"></p>
+  </section>
+
+  <section class="quote-band">
+    <div class="ornament" aria-hidden="true">❦</div>
+    <blockquote id="citation"></blockquote>
+  </section>
+
+  <section class="section" id="histoire">
+    <header class="section-head">
+      <p class="eyebrow">Chapitre par chapitre</p>
+      <h2>Leur histoire</h2>
+    </header>
+    <div id="chapitres"></div>
+  </section>
+
+  <section class="section section-tint" id="arbre">
+    <header class="section-head">
+      <p class="eyebrow">Cinq générations</p>
+      <h2>L'arbre de la famille</h2>
+      <p class="section-intro">Touchez un nom pour ouvrir sa fiche : sa vie, ses photos et ses archives.</p>
+    </header>
+    <div class="tree-scroll" id="treeScroll">
+      <div class="tree" id="tree"><svg class="tree-lines" id="treeLines" aria-hidden="true"></svg></div>
+    </div>
+    <p class="swipe-hint">Faites glisser l'arbre pour voir toute la famille</p>
+  </section>
+
+  <section class="section section-dark" id="archives">
+    <header class="section-head">
+      <p class="eyebrow eyebrow-gold">Ce que la famille a gardé <span class="tag demo-only">Transcriptions · formule Héritage</span></p>
+      <h2>Les archives de la famille</h2>
+      <p class="section-intro">Lettres, cartes postales, papiers de famille, recettes et objets. Ouvrez-les : chaque document est transcrit mot pour mot, et chaque objet raconte son histoire.</p>
+      <p class="demo-note">Documents fictifs de démonstration. Sur votre site : vos propres archives.</p>
+    </header>
+    <div class="chips chips-dark" id="archFilters" role="toolbar" aria-label="Filtrer les archives"></div>
+    <div class="archive-grid" id="archiveGrid"></div>
+    <p class="arch-more"><a href="#souvenirs">Et aussi : les souvenirs racontés par la famille</a></p>
+  </section>
+
+  <section class="section" id="galerie">
+    <header class="section-head">
+      <p class="eyebrow">L'album</p>
+      <h2>Les photos de famille</h2>
+    </header>
+    <div class="chips" id="galFilters" role="toolbar" aria-label="Filtrer les photos"></div>
+    <div class="gallery" id="gallery"></div>
+    <p class="demo-note center">Illustrations de démonstration. Sur votre site : vos propres photos, légendées.</p>
+  </section>
+
+  <section class="section section-tint" id="frise">
+    <header class="section-head">
+      <p class="eyebrow">De 1889 à aujourd'hui</p>
+      <h2>La frise de la famille</h2>
+    </header>
+    <ol class="timeline" id="timeline"></ol>
+  </section>
+
+  <section class="section" id="souvenirs">
+    <header class="section-head">
+      <p class="eyebrow">On se le raconte encore</p>
+      <h2>Anecdotes et souvenirs</h2>
+    </header>
+    <div class="memories" id="memories"></div>
+  </section>
+
+  <section class="fdf" id="fildefamille" hidden>
+    <div class="fdf-inner">
+      <p class="eyebrow eyebrow-gold">Fil de famille</p>
+      <h2>Et si c'était l'histoire de votre famille ?</h2>
+      <p class="fdf-lead">Fil de famille crée un site internet privé qui raconte et préserve l'histoire de votre famille. Vos ancêtres, vos souvenirs, vos photos, vos documents et les histoires transmises de génération en génération sont réunis dans un véritable patrimoine familial numérique.</p>
+
+      <div class="fdf-grid">
+        <div class="fdf-card fdf-card-main">
+          <p class="fdf-label">La formule conseillée · tarif de lancement</p>
+          <h3>Héritage</h3>
+          <p class="fdf-price">490 €</p>
+          <ul class="checks">
+            <li>Une conversation d'environ une heure avec un grand-parent, au téléphone ou en visio</li>
+            <li>L'histoire de la famille racontée en chapitres, et 3 biographies détaillées</li>
+            <li>L'arbre interactif et la frise de la famille</li>
+            <li>Jusqu'à 50 photos légendées et classées par époque</li>
+            <li>Jusqu'à 5 lettres ou documents transcrits (6 pages au total)</li>
+            <li>Les traditions, les recettes et les anecdotes mises en valeur</li>
+            <li>Un design aux couleurs de la famille et un nom de domaine pendant un an</li>
+          </ul>
+          <button class="btn btn-gold" data-devis="Héritage">Demander un devis</button>
+          <p class="fdf-small">Livré en 3 semaines environ. Deux séries de corrections, et rien n'est mis en ligne sans votre accord.</p>
+        </div>
+        <div class="fdf-side">
+          <div class="fdf-card">
+            <h3>Souvenir</h3>
+            <p class="fdf-price-sm">190 € <span>tarif de lancement</span></p>
+            <p>L'arbre sur 4 générations, l'histoire racontée, jusqu'à 30 photos légendées et la frise, à partir d'un questionnaire guidé.</p>
+            <button class="btn btn-line" data-devis="Souvenir">Choisir Souvenir</button>
+          </div>
+          <div class="fdf-card">
+            <h3>Mémoire</h3>
+            <p class="fdf-price-sm">à partir de 1 900 €</p>
+            <p>Plusieurs entretiens, la numérisation de vos albums chez vous, un travail historique avec un généalogiste partenaire et un livre imprimé. Sur devis.</p>
+            <button class="btn btn-line" data-devis="Mémoire">En parler</button>
+          </div>
+        </div>
+      </div>
+
+      <ol class="steps">
+        <li><b>Vous racontez.</b> Un questionnaire guidé et, pour Héritage, une conversation d'une heure avec un grand-parent.</li>
+        <li><b>J'écris et je construis.</b> Le récit, l'arbre, les photos, les archives transcrites.</li>
+        <li><b>Vous relisez et vous partagez.</b> Un lien privé pour la famille, et une copie complète des fichiers du site.</li>
+      </ol>
+      <p class="fdf-trust">Fil de famille est une jeune entreprise : les premières familles profitent du tarif de lancement, et chaque étape est validée avec vous avant d'avancer.</p>
+      <p class="fdf-gift">Pour Noël, le bon cadeau est envoyé tout de suite, et le site est réalisé quand vous le souhaitez.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer" id="footer"></footer>
+
+<!-- Fiche individuelle -->
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetName" hidden>
+  <div class="sheet-backdrop" data-close></div>
+  <article class="sheet-panel" tabindex="-1">
+    <button class="icon-btn sheet-close" data-close aria-label="Fermer la fiche">×</button>
+    <div id="sheetBody"></div>
+  </article>
+</div>
+
+<!-- Visionneuse de photos -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo agrandie" hidden>
+  <button class="icon-btn lb-close" data-lbclose aria-label="Fermer">×</button>
+  <button class="icon-btn lb-prev" id="lbPrev" aria-label="Photo précédente">‹</button>
+  <figure class="lb-figure">
+    <img id="lbImg" alt="">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+  <button class="icon-btn lb-next" id="lbNext" aria-label="Photo suivante">›</button>
+</div>
+
+<!-- Lecteur d'archives -->
+<div class="reader" id="reader" role="dialog" aria-modal="true" aria-labelledby="readerTitle" hidden>
+  <div class="sheet-backdrop" data-rclose></div>
+  <div class="reader-panel" tabindex="-1">
+    <button class="icon-btn reader-close" data-rclose aria-label="Fermer le document">×</button>
+    <div class="reader-doc">
+      <img id="readerImg" alt="">
+      <button class="btn btn-line reader-flip" id="readerFlip" hidden>Retourner la carte</button>
+    </div>
+    <div class="reader-text" id="readerText"></div>
+  </div>
+</div>
+
+<!-- Demande de devis -->
+<div class="sheet" id="devis" role="dialog" aria-modal="true" aria-labelledby="devisTitle" hidden>
+  <div class="sheet-backdrop" data-dclose></div>
+  <div class="sheet-panel devis-panel" tabindex="-1">
+    <button class="icon-btn sheet-close" data-dclose aria-label="Fermer">×</button>
+    <div id="devisBody"></div>
+  </div>
+</div>
+
+<script src="famille.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
